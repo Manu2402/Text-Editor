@@ -1,26 +1,25 @@
 # Text Editor (Kilo Clone)
 
-*A simple text editor on shell implemented via C language.*
+*A simple terminal text editor written in C.*
 
 ![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
 ![Platform](https://img.shields.io/badge/platform-Unix--like-lightgrey?style=flat)
 ![License](https://img.shields.io/badge/license-MIT-green?style=flat)
 
-![output](https://github.com/user-attachments/assets/b1582394-d44f-439a-b0da-762aa875e110)
+![Text editor running in a terminal](https://github.com/user-attachments/assets/b1582394-d44f-439a-b0da-762aa875e110)
 
 **[kilo tutorial](https://viewsourcecode.org/snaptoken/kilo/)**
 
 ## 🔎 overview/
 
-This project is a simple text editor written in **C**, following the official [kilo tutorial](https://viewsourcecode.org/snaptoken/kilo/).
-It is **not my original creation** — I implemented it step by step by studying the guide.
+This is a simple text editor written in **C** by following the official [kilo tutorial](https://viewsourcecode.org/snaptoken/kilo/). It is **not my original creation**: I implemented it step by step while studying the guide.
 
-- **Why:** The main goal of this project was to gain a deeper understanding of the **C programming language at a low level**, and to work directly with **POSIX system calls** in order to build a functioning text editor from scratch.
+- **Why:** I wanted a deeper understanding of **C at a low level**, working directly with **POSIX system calls** to build a functioning text editor from scratch.
 - **Learning objectives:**
-  - Explore **low-level C programming** beyond standard libraries
-  - Learn to interact with the terminal using **raw input mode**
-  - Practice handling **POSIX system calls** (e.g., `read`, `write`, `open`, `tcsetattr`, etc.)
-  - Understand how a minimal **text editor** works internally
+  - Explore **low-level C programming** beyond the standard libraries.
+  - Interact with the terminal in **raw input mode**.
+  - Practice handling **POSIX system calls** (`read`, `write`, `open`, `tcsetattr` and others).
+  - Understand how a minimal **text editor** works internally.
 
 ## 🕹️ functional/
 
@@ -29,11 +28,9 @@ It is **not my original creation** — I implemented it step by step by studying
 **Requirements**
 
 - A **Unix-like operating system** (Linux, macOS, WSL, etc.)
-- A **C compiler** (e.g., `gcc` or `clang`)
+- A **C compiler** (e.g. `gcc` or `clang`)
 
 **Build & run**
-
-To compile and run the editor:
 
 ```bash
 make
@@ -47,7 +44,7 @@ make
 - Simple text editing (insert and delete)
 - File saving
 - Status bar and message bar
-- Supports Unix-like environments
+- Support for Unix-like environments
 
 ## ⚙️ technical/
 
